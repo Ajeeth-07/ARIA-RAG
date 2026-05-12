@@ -1,0 +1,29 @@
+[
+  {
+    "query": "What are the exclusions in motor insurance?",
+    "relevant_keywords": ["exclusion", "not covered", "motor"],
+    "filters": {"lob": "Motor"},
+    "description": "Should retrieve exclusion sections from motor insurance policies"
+  },
+  {
+    "query": "What is the claim process for health insurance?",
+    "relevant_keywords": ["claim", "intimation", "process", "health"],
+    "filters": {"lob": "Health"},
+    "description": "Should retrieve claims procedure sections from health policies"
+  },
+  {
+    "query": "IRDAI guidelines for insurance distribution",
+    "relevant_keywords": ["IRDAI", "guideline", "distribution", "regulation"],
+    "description": "Should retrieve IRDAI regulatory documents"
+  },
+  {
+    "query": "What is the definition of sum insured?",
+    "relevant_keywords": ["sum insured", "definition", "insured amount"],
+    "description": "Should retrieve definition sections explaining sum insured"
+  },
+  {
+    "query": "Premium payment terms and conditions",
+    "relevant_keywords": ["premium", "payment", "terms", "conditions"],
+    "description": "Should retrieve premium and conditions sections"
+  }
+]

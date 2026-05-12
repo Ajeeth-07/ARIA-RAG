@@ -1,0 +1,30 @@
+# Environment secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ChromaDB data (persisted vectors)
+chroma_db/
+
+# Uploads
+uploads/
+
+# Docling model cache
+.docling/
+
+# Test artifacts
+chroma_db_test/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

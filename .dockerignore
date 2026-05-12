@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment secrets
+.env
+
+# ChromaDB data (mounted as volume — don't bake into image)
+chroma_db/
+
+# Uploaded files (mounted as volume)
+uploads/
+
+# Package build artifacts
+*.egg-info/
+dist/
+build/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test/dev artifacts
+*.log

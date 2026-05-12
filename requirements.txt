@@ -1,0 +1,24 @@
+# Core
+python-dotenv==1.1.0
+
+# Document Parsing & Chunking (Docling — ML-powered)
+docling
+tiktoken
+
+# Embeddings
+voyageai==0.3.7
+httpx==0.28.1
+
+# Vector Store (ChromaDB — embedded, no external DB needed)
+chromadb==0.6.3
+
+# BM25 Keyword Search
+rank-bm25==0.2.2
+
+# Evaluation
+numpy==2.2.4
+
+# API Server
+fastapi==0.115.12
+uvicorn==0.34.2
+python-multipart==0.0.20
